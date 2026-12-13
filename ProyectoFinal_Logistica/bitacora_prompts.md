@@ -69,3 +69,13 @@
   Se verificó que los datos cargaran correctamente desde la opción 14 del menú real, que las solicitudes prioritarias se atendieran en orden estricto (ALTA > MEDIA > BAJA + FIFO) y que la prueba de persistencia limpiara su carpeta temporal al terminar.
 - **Justificación de decisiones:**
   Generar los datos pasando por `SistemaLogistica` y `PersistenciaArchivos` garantizó consistencia total desde el origen, e incluir un centro desconectado permitió validar el manejo de grafos no conexos en Dijkstra.
+
+  ## Prompt 8: Auditoría Final, Análisis Big O y Documentación
+- **Prompt enviado:**
+  > Auditoría estricta de `src/` para descartar cualquier uso de Java Collections Framework, compilación limpia con `javac -Xlint:all`, re-ejecución de `CasosDePrueba` y generación de documentación en `docs/` (`analisis_complejidad_big_o.md`, `documentacion_tecnica_y_uml.md` con UML en Mermaid, y `manual_usuario.md`).
+- **Respuesta de la IA:**
+  Verificó que no existan colecciones de `java.util` en las 43 clases, confirmó 10/10 en pruebas y generó los 3 documentos en `docs/`, validando los comandos de PowerShell/CMD y el renderizado del diagrama UML de 41 clases en Mermaid.
+- **Modificaciones / Revisión:**
+  Se verificó que el análisis Big O refleje la implementación real (inserción O(n) en `ColaPrioridad` con lista ordenada, Dijkstra en O(E²) por esa misma cola, y ABB sin balancear de altura 13 con los datos de prueba).
+- **Justificación de decisiones:**
+  Documentar las complejidades reales de cada estructura (en lugar de teóricas genéricas) y añadir una guía de decisiones de diseño prepara el proyecto para una defensa técnica transparente y precisa.
