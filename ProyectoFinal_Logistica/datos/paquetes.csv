@@ -1,0 +1,61 @@
+id;remitente;destinatario;origen;destino;peso;prioridad;estado
+PKG-001;Jorge Mendoza;Zapatería Paso Firme;OAX;CDMX;38.3;BAJA;PENDIENTE
+PKG-002;Teresa Aguilar;Consultorio Dra. Salas;MTY;SLP;37.9;BAJA;PENDIENTE
+PKG-003;María Fernández;Mueblería Hogar;CDMX;PUE;15.2;ALTA;PENDIENTE
+PKG-004;Nicolás Vega;Panadería El Trigal;AGS;QRO;0.3;MEDIA;PENDIENTE
+PKG-005;Gabriela Morales;Comercial Norte S.A.;LEO;PUE;16.3;MEDIA;PENDIENTE
+PKG-006;Fernando Díaz;Librería El Saber;PUE;QRO;40.6;BAJA;PENDIENTE
+PKG-007;Bruno Martínez;Escuela Primaria Juárez;SLP;GDL;11.6;ALTA;PENDIENTE
+PKG-008;Quetzal Ibarra;Zapatería Paso Firme;VER;SLP;39.8;BAJA;PENDIENTE
+PKG-009;Sergio Flores;Óptica Visión Clara;OAX;PUE;39.9;BAJA;PENDIENTE
+PKG-010;Fernando Díaz;Ferretería El Tornillo;QRO;VER;0.5;ALTA;PENDIENTE
+PKG-011;Héctor Ramírez;Hospital Regional;GDL;PUE;9.0;MEDIA;PENDIENTE
+PKG-012;Ana López;Consultorio Dra. Salas;PUE;OAX;13.7;MEDIA;PENDIENTE
+PKG-013;María Fernández;Ferretería El Tornillo;LEO;CDMX;27.0;ALTA;PENDIENTE
+PKG-014;Quetzal Ibarra;Librería El Saber;VER;PUE;10.5;ALTA;PENDIENTE
+PKG-015;Pablo Rojas;Refaccionaria Ruiz;QRO;PUE;31.9;ALTA;PENDIENTE
+PKG-016;Pablo Rojas;Zapatería Paso Firme;QRO;PUE;32.8;BAJA;PENDIENTE
+PKG-017;Isabel Cruz;Abarrotes Doña Lupe;LEO;OAX;11.4;MEDIA;PENDIENTE
+PKG-018;Quetzal Ibarra;Ferretería El Tornillo;LEO;OAX;36.0;MEDIA;PENDIENTE
+PKG-019;Karla Ortiz;Ferretería El Tornillo;CDMX;AGS;33.5;BAJA;PENDIENTE
+PKG-020;Teresa Aguilar;Florería Primavera;QRO;CDMX;17.4;BAJA;PENDIENTE
+PKG-021;Rosa Jiménez;Distribuidora del Golfo;OAX;VER;34.2;ALTA;PENDIENTE
+PKG-022;Sergio Flores;Farmacia La Esperanza;PUE;CDMX;3.8;MEDIA;PENDIENTE
+PKG-023;Olga Castillo;Abarrotes Doña Lupe;GDL;OAX;6.5;MEDIA;PENDIENTE
+PKG-024;Teresa Aguilar;Óptica Visión Clara;OAX;MTY;6.3;MEDIA;PENDIENTE
+PKG-025;Héctor Ramírez;Refaccionaria Ruiz;PUE;AGS;5.6;ALTA;PENDIENTE
+PKG-026;Héctor Ramírez;Óptica Visión Clara;GDL;VER;38.3;BAJA;PENDIENTE
+PKG-027;Ana López;Laboratorio Clínico Vida;QRO;GDL;17.3;MEDIA;PENDIENTE
+PKG-028;Ana López;Clínica San Rafael;PUE;MTY;33.4;MEDIA;PENDIENTE
+PKG-029;Nicolás Vega;Óptica Visión Clara;CDMX;QRO;16.5;ALTA;PENDIENTE
+PKG-030;Elena Torres;Farmacia La Esperanza;AGS;CDMX;7.8;BAJA;PENDIENTE
+PKG-031;Jorge Mendoza;Florería Primavera;LEO;OAX;29.0;MEDIA;PENDIENTE
+PKG-032;Carla Ruiz;Refaccionaria Ruiz;VER;AGS;30.5;BAJA;PENDIENTE
+PKG-033;Rosa Jiménez;Refaccionaria Ruiz;CDMX;SLP;33.0;ALTA;PENDIENTE
+PKG-034;Sergio Flores;Abarrotes Doña Lupe;AGS;LEO;30.0;BAJA;PENDIENTE
+PKG-035;Bruno Martínez;Hospital Regional;SLP;OAX;4.9;MEDIA;PENDIENTE
+PKG-036;Diego Hernández;Taller Mecánico Ortega;GDL;PUE;20.7;ALTA;EN_TRANSITO
+PKG-037;Bruno Martínez;Óptica Visión Clara;GDL;PUE;15.5;ALTA;EN_TRANSITO
+PKG-038;Nicolás Vega;Refaccionaria Ruiz;LEO;OAX;37.1;MEDIA;EN_TRANSITO
+PKG-039;María Fernández;Comercial Norte S.A.;QRO;AGS;39.9;ALTA;EN_TRANSITO
+PKG-040;Luis Navarro;Taller Mecánico Ortega;PUE;QRO;3.3;MEDIA;EN_TRANSITO
+PKG-041;Elena Torres;Consultorio Dra. Salas;MTY;AGS;23.1;ALTA;EN_TRANSITO
+PKG-042;Isabel Cruz;Farmacia La Esperanza;QRO;CDMX;4.0;BAJA;EN_TRANSITO
+PKG-043;Nicolás Vega;Escuela Primaria Juárez;GDL;CDMX;34.7;ALTA;EN_TRANSITO
+PKG-044;Jorge Mendoza;Farmacia La Esperanza;LEO;PUE;43.1;BAJA;ENTREGADO
+PKG-045;Teresa Aguilar;Ferretería El Tornillo;CDMX;SLP;44.6;BAJA;ENTREGADO
+PKG-046;Elena Torres;Mueblería Hogar;AGS;OAX;26.5;MEDIA;ENTREGADO
+PKG-047;Bruno Martínez;Taller Mecánico Ortega;GDL;PUE;29.2;MEDIA;ENTREGADO
+PKG-048;Luis Navarro;Laboratorio Clínico Vida;OAX;VER;25.0;ALTA;ENTREGADO
+PKG-049;María Fernández;Consultorio Dra. Salas;SLP;VER;31.2;ALTA;ENTREGADO
+PKG-050;Pablo Rojas;Abarrotes Doña Lupe;CDMX;SLP;41.5;ALTA;ENTREGADO
+PKG-051;Elena Torres;Taller Mecánico Ortega;OAX;PUE;6.7;BAJA;ENTREGADO
+PKG-052;Elena Torres;Consultorio Dra. Salas;MTY;CDMX;9.8;BAJA;CANCELADO
+PKG-053;Gabriela Morales;Clínica San Rafael;SLP;PUE;29.0;MEDIA;CANCELADO
+PKG-054;Carla Ruiz;Librería El Saber;MTY;QRO;29.0;MEDIA;CANCELADO
+PKG-055;Fernando Díaz;Papelería La Pluma;SLP;GDL;2.0;ALTA;CANCELADO
+PKG-056;Isabel Cruz;Florería Primavera;LEO;QRO;10.6;BAJA;PENDIENTE
+PKG-057;Karla Ortiz;Refaccionaria Ruiz;CDMX;AGS;20.1;MEDIA;PENDIENTE
+PKG-058;Teresa Aguilar;Abarrotes Doña Lupe;SLP;PUE;31.0;MEDIA;PENDIENTE
+PKG-059;Bruno Martínez;Farmacia La Esperanza;PUE;MTY;1.1;MEDIA;PENDIENTE
+PKG-060;Diego Hernández;Distribuidora del Golfo;VER;LEO;4.4;ALTA;PENDIENTE
